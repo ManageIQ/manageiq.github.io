@@ -14849,6 +14849,10 @@ code {
   fill: var(--color-text-primary);
 }
 
+#platform_nutanix #text {
+  fill: var(--color-text-primary);
+}
+
 #platform_openshift {
   width: 6em;
 }
